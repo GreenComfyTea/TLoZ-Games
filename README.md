@@ -1,5 +1,7 @@
 # The Legend of Zelda Games
 
+**11/23 (47.83%)**
+
 **No.**		| **Completion**	| **Title**										                    	| Year | Platform
 --------- | --------------- | ------------------------------------------------- | ---- | --------
 **1**		  | ✔️				      | **The Legend of Zelda**						              	| 1986 | Famicom Disk System 
