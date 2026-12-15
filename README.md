@@ -76,5 +76,5 @@
 **20**    | ❌				      | **The Legend of Zelda: Link's Awakening Remake**  | 2019 | Switch
 **21**    | ✔️🔶	  	      | **The Legend of Zelda: Tears of the Kingdom**		  | 2023 | Switch
 ‎			    | ‎				      	|							  						                        | 2025 | Switch 2
-‎**22**    | 			  	      | **The Legend of Zelda: Echoes of Wisdom**		      | 2024 | Switch
+‎**22**    | ❌		  	      | **The Legend of Zelda: Echoes of Wisdom**		      | 2024 | Switch
 **23**    | ✔️🔶	  	      | **The Legend of Zelda: Ocarina of Time Remake**	  | 2026 | Switch 2
